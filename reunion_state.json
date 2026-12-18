@@ -1,0 +1,257 @@
+{
+  "groups": {
+    "YT-4821": {
+      "code": "YT-4821",
+      "name": "Araku & Vizag Trail Crew",
+      "appMode": "FindMe Cloud",
+      "destination": "Visakhapatnam",
+      "createdAt": "2026-12-18T05:26:41Z",
+      "meetingPoint": {
+        "name": "Kailasagiri Hilltop Viewpoint",
+        "lat": 17.7492,
+        "lng": 83.3422,
+        "notes": "Meet near the ropeway plaza by 4:30 PM",
+        "radiusMeters": 250
+      },
+      "members": [
+        {
+          "id": "mem-ananya",
+          "name": "Ananya R.",
+          "role": "Trip Lead",
+          "avatar": "AR",
+          "color": "#1B4332",
+          "lat": 17.72977,
+          "lng": 83.33226,
+          "battery": 86,
+          "status": "Moving toward meetup",
+          "note": "At RK Beach promenade",
+          "trail": [
+            [
+              17.709,
+              83.318
+            ],
+            [
+              17.7115,
+              83.321
+            ],
+            [
+              17.7143,
+              83.3236
+            ],
+            [
+              17.72257,
+              83.32775
+            ],
+            [
+              17.72977,
+              83.33226
+            ]
+          ],
+          "updatedAt": "2026-12-18T06:09:52Z"
+        },
+        {
+          "id": "mem-karthik",
+          "name": "Karthik V.",
+          "role": "Navigator",
+          "avatar": "KV",
+          "color": "#C9971F",
+          "lat": 17.75997,
+          "lng": 83.36807,
+          "battery": 74,
+          "status": "Moving toward meetup",
+          "note": "Leaving Rushikonda viewpoint",
+          "trail": [
+            [
+              17.781,
+              83.3855
+            ],
+            [
+              17.774,
+              83.385
+            ],
+            [
+              17.7681,
+              83.3853
+            ],
+            [
+              17.76418,
+              83.37552
+            ],
+            [
+              17.75997,
+              83.36807
+            ]
+          ],
+          "updatedAt": "2026-12-18T06:09:52Z"
+        },
+        {
+          "id": "mem-meera",
+          "name": "Meera S.",
+          "role": "Family",
+          "avatar": "MS",
+          "color": "#2D8A5E",
+          "lat": 17.7419,
+          "lng": 83.34096,
+          "battery": 92,
+          "status": "Moving toward meetup",
+          "note": "Near Tenneti Park cliff trail",
+          "trail": [
+            [
+              17.732,
+              83.335
+            ],
+            [
+              17.735,
+              83.3372
+            ],
+            [
+              17.7376,
+              83.3389
+            ],
+            [
+              17.74055,
+              83.33976
+            ],
+            [
+              17.7419,
+              83.34096
+            ]
+          ],
+          "updatedAt": "2026-12-18T06:09:52Z"
+        },
+        {
+          "id": "mem-tl0acp",
+          "name": "You (Traveler)",
+          "role": "Explorer",
+          "avatar": "YOU",
+          "color": "#1B4332",
+          "lat": 17.70094,
+          "lng": 83.24977,
+          "battery": 95,
+          "status": "Moving toward meetup",
+          "note": "Live on common map",
+          "trail": [
+            [
+              17.68428,
+              83.2187
+            ],
+            [
+              17.70094,
+              83.24977
+            ]
+          ],
+          "updatedAt": "2026-12-18T06:09:52Z"
+        }
+      ],
+      "alerts": [
+        {
+          "sender": "You (Traveler)",
+          "type": "checkin",
+          "message": "Checked in live via Find Mates",
+          "id": "al-1797573427994",
+          "time": "2026-12-18T05:57:07Z"
+        },
+        {
+          "id": "al-1797573380314",
+          "sender": "You (Traveler)",
+          "type": "join",
+          "message": "Joined via invite code YT-4821",
+          "time": "2026-12-18T05:56:20Z"
+        },
+        {
+          "sender": "You (Traveler)",
+          "type": "checkin",
+          "message": "Checked in live via Find Mates",
+          "id": "al-1797572776265",
+          "time": "2026-12-18T05:46:16Z"
+        },
+        {
+          "id": "al-1",
+          "sender": "Ananya R.",
+          "type": "checkin",
+          "message": "Created reunion point at Kailasagiri Hilltop Viewpoint",
+          "time": "2026-12-18T05:26:41Z"
+        }
+      ]
+    },
+    "FM-2026": {
+      "code": "FM-2026",
+      "name": "Tirumala Family Yatra",
+      "appMode": "Famtrail",
+      "destination": "Tirupati",
+      "createdAt": "2026-12-18T05:26:41Z",
+      "meetingPoint": {
+        "name": "Kapila Theertham Courtyard",
+        "lat": 13.6531,
+        "lng": 79.4209,
+        "notes": "Main archway gate by the stone steps",
+        "radiusMeters": 200
+      },
+      "members": [
+        {
+          "id": "mem-srinivas",
+          "name": "Srinivas K.",
+          "role": "Parent",
+          "avatar": "SK",
+          "color": "#1B4332",
+          "lat": 13.6458,
+          "lng": 79.4192,
+          "battery": 79,
+          "status": "Walking",
+          "note": "Heading north on Kapila Theertham Rd",
+          "trail": [
+            [
+              13.638,
+              79.418
+            ],
+            [
+              13.642,
+              79.4187
+            ],
+            [
+              13.6458,
+              79.4192
+            ]
+          ],
+          "updatedAt": "2026-12-18T05:26:41Z"
+        },
+        {
+          "id": "mem-divya",
+          "name": "Divya K.",
+          "role": "Family",
+          "avatar": "DK",
+          "color": "#B45309",
+          "lat": 13.6525,
+          "lng": 79.4216,
+          "battery": 88,
+          "status": "Arrived",
+          "note": "Waiting near archway entrance",
+          "trail": [
+            [
+              13.6495,
+              79.424
+            ],
+            [
+              13.651,
+              79.4228
+            ],
+            [
+              13.6525,
+              79.4216
+            ]
+          ],
+          "updatedAt": "2026-12-18T05:26:41Z"
+        }
+      ],
+      "alerts": [
+        {
+          "id": "al-2",
+          "sender": "Divya K.",
+          "type": "checkin",
+          "message": "Arrived safely inside safe-zone radius",
+          "time": "2026-12-18T05:26:41Z"
+        }
+      ]
+    }
+  }
+}

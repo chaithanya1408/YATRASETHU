@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: yatrasethu
+    runtime: python
+    plan: free
+    buildCommand: python scripts/verify_catalog.py
+    startCommand: python server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PYTHON_VERSION
+        value: 3.13.7
